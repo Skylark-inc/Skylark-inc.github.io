@@ -41,12 +41,12 @@
     {
       "id": "nxt",
       "product": "nXt",
-      "version": "1.0.1",
+      "version": "1.1",
       "type": "",
       "minimumOS": "26.0",
       "maximumOS": null,
       "releasePage": "https://skylark-inc.github.io/nXt",
-      "downloadURL": "https://www.icloud.com/shortcuts/5fb753b203654701a2c1923910cfc368",
+      "downloadURL": "https://www.icloud.com/shortcuts/0778ebf061dc403babd43a1b54b4547e",
       "available": true,
       "eol": false
     }
