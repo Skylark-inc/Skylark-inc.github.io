@@ -1,10 +1,11 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-09-13",
+  "lastUpdated": "2026-12-06",
   "releases": [
     {
       "id": "skylark-e",
       "product": "Skylark e",
+      "version": "1.3.1",
       "type": "non-server",
       "minimumOS": "18.0",
       "maximumOS": null,
@@ -16,6 +17,7 @@
     {
       "id": "skylark-fe",
       "product": "Skylark Fe",
+      "version": "1.0",
       "type": "non-server",
       "minimumOS": "15.0",
       "maximumOS": "17.7.11",
@@ -27,6 +29,7 @@
     {
       "id": "skylark-se",
       "product": "Skylark Se",
+      "version": "",
       "type": "non-server",
       "minimumOS": "14.3",
       "maximumOS": "14.8.1",
@@ -38,6 +41,7 @@
     {
       "id": "nxt",
       "product": "nXt",
+      "version": "1.0.1",
       "type": "",
       "minimumOS": "26.0",
       "maximumOS": null,
